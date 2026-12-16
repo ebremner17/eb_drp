@@ -25,6 +25,10 @@
             "type": "vcs",
             "url": "https://github.com/ebremner17/eb_config"
         },
+        "ebremner17/eb_mcp": {
+            "type": "vcs",
+            "url": "https://github.com/ebremner17/eb_mcp"
+        },
         "ebremner17/erics_theme": {
             "type": "vcs",
             "url": "https://github.com/ebremner17/erics_theme"
@@ -52,6 +56,7 @@
         "ebremner17/eb_blog": "1.0.x-dev",
         "ebremner17/eb_components": "1.0.x-dev",
         "ebremner17/eb_config": "1.0.x-dev",
+        "ebremner17/eb_mcp": "1.0.x-dev",
         "ebremner17/erics_theme": "1.0.x-dev",
         "ebremner17/parenting_schedule": "1.0.x-dev",
         "ebremner17/school_schedule": "1.0.x-dev"
